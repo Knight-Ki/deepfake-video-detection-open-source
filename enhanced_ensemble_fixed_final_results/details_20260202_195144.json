@@ -1,0 +1,175 @@
+{
+  "config": {
+    "splits_dir": "data/processed/splits",
+    "batch_size": 2,
+    "base_frames": 8,
+    "min_accuracy": 0.95,
+    "target_accuracy": 0.97,
+    "noise_prob": 0.5,
+    "strict_testing": false
+  },
+  "high_accuracy_models": [
+    {
+      "name": "Multimodal_Transformer",
+      "accuracy": 0.9652173913043478,
+      "type": "multimodal",
+      "model_path": "checkpoints/multimodal_best.pth",
+      "max_frames": 8,
+      "use_single_modal": false
+    },
+    {
+      "name": "High_Accuracy_Transformer",
+      "accuracy": 0.9630434782608696,
+      "type": "multimodal",
+      "model_path": "checkpoints/high_accuracy_training/best_model_acc_9663_epoch8_20260118_172641.pth",
+      "max_frames": 8,
+      "use_single_modal": false
+    },
+    {
+      "name": "SimpleCNN_RGB",
+      "accuracy": 0.9619565217391305,
+      "type": "simple_cnn",
+      "model_path": "checkpoints/single_modal_RGB_noisy/best_simple_cnn_RGB_noisy_best.pth",
+      "max_frames": 8,
+      "use_single_modal": true
+    },
+    {
+      "name": "EfficientNet_RGB",
+      "accuracy": 0.9576086956521739,
+      "type": "rgb_only",
+      "model_path": "checkpoints/phase5_complete_fixed/backbone_efficientnet_complete_best.pth",
+      "max_frames": 8,
+      "use_single_modal": false
+    }
+  ],
+  "test_model_accuracies": {
+    "High_Accuracy_Transformer": 0.9522776572668112,
+    "Multimodal_Transformer": 0.9544468546637744,
+    "EfficientNet_RGB": 0.9436008676789588,
+    "SimpleCNN_RGB": 0.8644251626898047
+  },
+  "validation_model_accuracies": {
+    "High_Accuracy_Transformer": 0.9630434782608696,
+    "Multimodal_Transformer": 0.9652173913043478,
+    "EfficientNet_RGB": 0.9576086956521739,
+    "SimpleCNN_RGB": 0.9619565217391305,
+    "Flow_ResNet18": 0.9184782608695652
+  },
+  "all_results": [
+    {
+      "method": "simple_voting",
+      "accuracy": 0.955531453362256,
+      "precision": 0.9570994182971972,
+      "recall": 0.955531453362256,
+      "f1": 0.9554932860817914,
+      "confusion_matrix": [
+        [
+          427,
+          34
+        ],
+        [
+          7,
+          454
+        ]
+      ],
+      "class_metrics": {
+        "real": {
+          "precision": 0.9838709677419355,
+          "recall": 0.9262472885032538
+        },
+        "fake": {
+          "precision": 0.930327868852459,
+          "recall": 0.9848156182212582
+        }
+      }
+    },
+    {
+      "method": "weighted_voting",
+      "accuracy": 0.955531453362256,
+      "precision": 0.9584848829279381,
+      "recall": 0.955531453362256,
+      "f1": 0.9554597244068976,
+      "confusion_matrix": [
+        [
+          422,
+          39
+        ],
+        [
+          2,
+          459
+        ]
+      ],
+      "class_metrics": {
+        "real": {
+          "precision": 0.9952830188679245,
+          "recall": 0.9154013015184381
+        },
+        "fake": {
+          "precision": 0.9216867469879518,
+          "recall": 0.9956616052060737
+        }
+      }
+    },
+    {
+      "method": "gb_stacking",
+      "accuracy": 0.9793926247288504,
+      "precision": 0.9802083333333333,
+      "recall": 0.9793926247288504,
+      "f1": 0.9793838698022767,
+      "confusion_matrix": [
+        [
+          442,
+          19
+        ],
+        [
+          0,
+          461
+        ]
+      ],
+      "class_metrics": {
+        "real": {
+          "precision": 1.0,
+          "recall": 0.9587852494577006
+        },
+        "fake": {
+          "precision": 0.9604166666666667,
+          "recall": 1.0
+        }
+      },
+      "cv_mean": 0.9430341993637328,
+      "cv_std": 0.01620493107104981,
+      "test_accuracy": 0.9513513513513514
+    }
+  ],
+  "best_result": {
+    "method": "gb_stacking",
+    "accuracy": 0.9793926247288504,
+    "precision": 0.9802083333333333,
+    "recall": 0.9793926247288504,
+    "f1": 0.9793838698022767,
+    "confusion_matrix": [
+      [
+        442,
+        19
+      ],
+      [
+        0,
+        461
+      ]
+    ],
+    "class_metrics": {
+      "real": {
+        "precision": 1.0,
+        "recall": 0.9587852494577006
+      },
+      "fake": {
+        "precision": 0.9604166666666667,
+        "recall": 1.0
+      }
+    },
+    "cv_mean": 0.9430341993637328,
+    "cv_std": 0.01620493107104981,
+    "test_accuracy": 0.9513513513513514
+  },
+  "timestamp": "20260202_195144"
+}

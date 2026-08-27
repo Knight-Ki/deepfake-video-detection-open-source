@@ -1,0 +1,6 @@
+﻿Ranking,Model_Name,Accuracy,F1_Score,Recall,Precision,AUC_ROC,Avg_Confidence,Real_Video_Recall,Real_Video_Accuracy,Fake_Video_Recall,Fake_Video_Accuracy,Total_Samples,Real_Samples,Fake_Samples
+1,Multimodal_Transformer_Best,0.9544,0.9544,0.9544,0.9561,0.9656,0.9408,0.9241,0.9241,0.9848,0.9848,922,461,461
+2,High_Accuracy_Model,0.9523,0.9522,0.9523,0.9537,0.9634,0.9295,0.9241,0.9241,0.9805,0.9805,922,461,461
+3,EfficientNet_Complete_Best,0.9436,0.9434,0.9436,0.9489,0.9771,0.9406,0.8894,0.8894,0.9978,0.9978,922,461,461
+4,Flow_Only_Focal,0.9197,0.9196,0.9197,0.9229,0.9376,0.7832,0.8764,0.8764,0.9631,0.9631,922,461,461
+5,SimpleCNN_Best,0.8644,0.8642,0.8644,0.8668,0.9418,0.9355,0.9046,0.9046,0.8243,0.8243,922,461,461

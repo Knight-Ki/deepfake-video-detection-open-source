@@ -1,0 +1,94 @@
+============================================================
+模型评估报告
+============================================================
+
+模型信息:
+  模型名称: backbone_efficientnet_complete_best
+  骨干网络: unknown
+  噪声增强: 是
+  噪声概率: 0.5
+  训练最佳准确率: 0.9630
+  训练最佳召回率: 0.9609
+  评估数据集: test
+  评估时间: 20260128_134438
+
+============================================================
+评估结果:
+============================================================
+
+整体指标:
+  准确率: 0.9577
+  精确率: 0.9595
+  召回率: 0.9577
+  F1分数: 0.9577
+  ROC-AUC: 0.9825
+  样本总数: 922
+
+每类指标:
+  真实:
+    精确率: 0.9884
+    召回率: 0.9262
+    F1分数: 0.9563
+  虚假:
+    精确率: 0.9306
+    召回率: 0.9892
+    F1分数: 0.9590
+
+错误分析:
+  总样本数: 922
+  正确预测: 883
+  错误预测: 39
+  错误率: 0.0423
+  假正例(FP): 34
+  假负例(FN): 5
+
+前10个错误分类样本:
+  1. data/processed/splits\test\real\real_aug_1292_16__outside_talking_pan_laughing.mp4
+      真实: 真实, 预测: 虚假, 置信度: 0.6310, 类型: FP
+  2. data/processed/splits\test\real\real_aug_2233_04__talking_against_wall.mp4
+      真实: 真实, 预测: 虚假, 置信度: 0.8231, 类型: FP
+  3. data/processed/splits\test\real\real_orig_0003_01__kitchen_still.mp4
+      真实: 真实, 预测: 虚假, 置信度: 0.8184, 类型: FP
+  4. data/processed/splits\test\real\real_orig_0006_01__outside_talking_still_laughing.mp4
+      真实: 真实, 预测: 虚假, 置信度: 0.8197, 类型: FP
+  5. data/processed/splits\test\real\real_orig_0009_01__talking_against_wall.mp4
+      真实: 真实, 预测: 虚假, 置信度: 0.8316, 类型: FP
+  6. data/processed/splits\test\real\real_orig_0035_03__kitchen_still.mp4
+      真实: 真实, 预测: 虚假, 置信度: 0.8856, 类型: FP
+  7. data/processed/splits\test\real\real_orig_0040_03__secret_conversation.mp4
+      真实: 真实, 预测: 虚假, 置信度: 0.8868, 类型: FP
+  8. data/processed/splits\test\real\real_orig_0046_03__walking_outside_cafe_disgusted.mp4
+      真实: 真实, 预测: 虚假, 置信度: 0.7651, 类型: FP
+  9. data/processed/splits\test\real\real_orig_0053_04__podium_speech_happy.mp4
+      真实: 真实, 预测: 虚假, 置信度: 0.9300, 类型: FP
+  10. data/processed/splits\test\real\real_orig_0054_04__secret_conversation.mp4
+      真实: 真实, 预测: 虚假, 置信度: 0.8522, 类型: FP
+
+============================================================
+详细分类报告:
+============================================================
+
+真实:
+  精确率: 0.9884
+  召回率: 0.9262
+  F1分数: 0.9563
+  支持数: 461.0
+
+虚假:
+  精确率: 0.9306
+  召回率: 0.9892
+  F1分数: 0.9590
+  支持数: 461.0
+
+macro avg:
+  精确率: 0.9595
+  召回率: 0.9577
+  F1分数: 0.9577
+  支持数: 922.0
+
+weighted avg:
+  精确率: 0.9595
+  召回率: 0.9577
+  F1分数: 0.9577
+  支持数: 922.0
+

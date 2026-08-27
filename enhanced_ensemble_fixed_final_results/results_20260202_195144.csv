@@ -1,0 +1,4 @@
+﻿Method,Accuracy,F1_Score,Precision,Recall,CV_Mean,Test_Acc
+gb_stacking,97.9393%,97.9384%,98.0208%,97.9393%,94.3034%,95.1351%
+simple_voting,95.5531%,95.5493%,95.7099%,95.5531%,,
+weighted_voting,95.5531%,95.5460%,95.8485%,95.5531%,,

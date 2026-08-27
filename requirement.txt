@@ -1,0 +1,23 @@
+# 深度学习核心
+torch>=2.0.0
+torchvision>=0.15.0
+
+# 科学计算
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+
+# 计算机视觉
+opencv-python>=4.8.0
+Pillow>=10.0.0
+imageio>=2.26.0
+
+# 可视化
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# 工具
+tqdm>=4.65.0
+PyYAML>=6.0
+tensorboard>=2.13.0
+joblib>=1.3.0

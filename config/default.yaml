@@ -1,0 +1,40 @@
+# 数据路径配置 - Windows路径格式
+data:
+  raw_data_path: "data\\raw"
+  processed_data_path: "data\\processed"
+
+  # 类别文件夹名称
+  real_class: "real"
+  fake_class: "fake"
+
+  # 处理后的数据子目录
+  faces_dir: "faces"
+  optical_flow_dir: "optical_flow"
+  keypoints_dir: "keypoints"
+
+# 数据处理参数
+preprocessing:
+  face_detection:
+    detector: "mtcnn"  # Windows推荐用mtcnn，更稳定
+    output_size: 224
+    margin: 0.2
+
+  optical_flow:
+    method: "farneback"
+    max_frames: 16
+    save_visualization: false
+
+  keypoints:
+    method: "mediapipe"
+    num_points: 468
+
+# 数据平衡参数
+balancing:
+  target_ratio: 1.0  # 正负样本比例 1:1
+  augmentation_methods: ["flip", "rotate", "brightness", "contrast", "noise"]
+
+# 训练测试划分
+split:
+  test_ratio: 0.2
+  val_ratio: 0.1
+  random_seed: 42

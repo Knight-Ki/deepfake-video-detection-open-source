@@ -1,0 +1,277 @@
+{
+  "config": {
+    "test_dir": "E:/python project/deepfake-video-detection/data/processed/splits",
+    "batch_size": 4,
+    "max_frames": 8,
+    "skip_cache": false,
+    "evaluated_models": 5,
+    "device": "cuda",
+    "timestamp": "2026-01-28T23:59:31.128044"
+  },
+  "models": {
+    "SimpleCNN_Best": {
+      "model_name": "SimpleCNN_Best",
+      "accuracy": 0.8644251626898047,
+      "precision": 0.8667879063423506,
+      "recall": 0.8644251626898047,
+      "f1_score": 0.8642064768502973,
+      "auc_score": 0.941779871165673,
+      "avg_confidence": 0.9354850649833679,
+      "std_confidence": 0.08606119453907013,
+      "precision_class": [
+        0.8373493975903614,
+        0.8962264150943396
+      ],
+      "recall_class": [
+        0.9045553145336226,
+        0.824295010845987
+      ],
+      "class_accuracy": [
+        0.9045553145336226,
+        0.824295010845987
+      ],
+      "confusion_matrix": [
+        [
+          417,
+          44
+        ],
+        [
+          81,
+          380
+        ]
+      ],
+      "total_samples": 922,
+      "real_samples": 461,
+      "fake_samples": 461
+    },
+    "Multimodal_Transformer_Best": {
+      "model_name": "Multimodal_Transformer_Best",
+      "accuracy": 0.9544468546637744,
+      "precision": 0.9561295380590072,
+      "recall": 0.9544468546637744,
+      "f1_score": 0.9544048039561992,
+      "auc_score": 0.9655657558547155,
+      "avg_confidence": 0.9407756328582764,
+      "std_confidence": 0.0768996924161911,
+      "precision_class": [
+        0.9838337182448037,
+        0.9284253578732107
+      ],
+      "recall_class": [
+        0.9240780911062907,
+        0.9848156182212582
+      ],
+      "class_accuracy": [
+        0.9240780911062907,
+        0.9848156182212582
+      ],
+      "confusion_matrix": [
+        [
+          426,
+          35
+        ],
+        [
+          7,
+          454
+        ]
+      ],
+      "total_samples": 922,
+      "real_samples": 461,
+      "fake_samples": 461
+    },
+    "Flow_Only_Focal": {
+      "model_name": "Flow_Only_Focal",
+      "accuracy": 0.9197396963123644,
+      "precision": 0.9229237487021207,
+      "recall": 0.9197396963123644,
+      "f1_score": 0.9195883481597767,
+      "auc_score": 0.9376485147350144,
+      "avg_confidence": 0.7831563353538513,
+      "std_confidence": 0.1592317372560501,
+      "precision_class": [
+        0.9596199524940617,
+        0.8862275449101796
+      ],
+      "recall_class": [
+        0.8763557483731019,
+        0.9631236442516269
+      ],
+      "class_accuracy": [
+        0.8763557483731019,
+        0.9631236442516269
+      ],
+      "confusion_matrix": [
+        [
+          404,
+          57
+        ],
+        [
+          17,
+          444
+        ]
+      ],
+      "total_samples": 922,
+      "real_samples": 461,
+      "fake_samples": 461
+    },
+    "EfficientNet_Complete_Best": {
+      "model_name": "EfficientNet_Complete_Best",
+      "accuracy": 0.9436008676789588,
+      "precision": 0.9488813023459559,
+      "recall": 0.9436008676789588,
+      "f1_score": 0.9434345150451166,
+      "auc_score": 0.9770752066854569,
+      "avg_confidence": 0.940568745136261,
+      "std_confidence": 0.0835399180650711,
+      "precision_class": [
+        0.9975669099756691,
+        0.9001956947162426
+      ],
+      "recall_class": [
+        0.8893709327548807,
+        0.9978308026030369
+      ],
+      "class_accuracy": [
+        0.8893709327548807,
+        0.9978308026030369
+      ],
+      "confusion_matrix": [
+        [
+          410,
+          51
+        ],
+        [
+          1,
+          460
+        ]
+      ],
+      "total_samples": 922,
+      "real_samples": 461,
+      "fake_samples": 461
+    },
+    "High_Accuracy_Model": {
+      "model_name": "High_Accuracy_Model",
+      "accuracy": 0.9522776572668112,
+      "precision": 0.9537208808326842,
+      "recall": 0.9522776572668112,
+      "f1_score": 0.9522396775165761,
+      "auc_score": 0.9633636205363234,
+      "avg_confidence": 0.9294576048851013,
+      "std_confidence": 0.06980601698160172,
+      "precision_class": [
+        0.9793103448275862,
+        0.9281314168377823
+      ],
+      "recall_class": [
+        0.9240780911062907,
+        0.9804772234273319
+      ],
+      "class_accuracy": [
+        0.9240780911062907,
+        0.9804772234273319
+      ],
+      "confusion_matrix": [
+        [
+          426,
+          35
+        ],
+        [
+          9,
+          452
+        ]
+      ],
+      "total_samples": 922,
+      "real_samples": 461,
+      "fake_samples": 461
+    }
+  },
+  "summary": [
+    {
+      "Ranking": "",
+      "Model_Name": "SimpleCNN_Best",
+      "Accuracy": "0.8644",
+      "F1_Score": "0.8642",
+      "Recall": "0.8644",
+      "Precision": "0.8668",
+      "AUC_ROC": "0.9418",
+      "Avg_Confidence": "0.9355",
+      "Real_Video_Recall": "0.9046",
+      "Real_Video_Accuracy": "0.9046",
+      "Fake_Video_Recall": "0.8243",
+      "Fake_Video_Accuracy": "0.8243",
+      "Total_Samples": 922,
+      "Real_Samples": 461,
+      "Fake_Samples": 461
+    },
+    {
+      "Ranking": "",
+      "Model_Name": "Multimodal_Transformer_Best",
+      "Accuracy": "0.9544",
+      "F1_Score": "0.9544",
+      "Recall": "0.9544",
+      "Precision": "0.9561",
+      "AUC_ROC": "0.9656",
+      "Avg_Confidence": "0.9408",
+      "Real_Video_Recall": "0.9241",
+      "Real_Video_Accuracy": "0.9241",
+      "Fake_Video_Recall": "0.9848",
+      "Fake_Video_Accuracy": "0.9848",
+      "Total_Samples": 922,
+      "Real_Samples": 461,
+      "Fake_Samples": 461
+    },
+    {
+      "Ranking": "",
+      "Model_Name": "Flow_Only_Focal",
+      "Accuracy": "0.9197",
+      "F1_Score": "0.9196",
+      "Recall": "0.9197",
+      "Precision": "0.9229",
+      "AUC_ROC": "0.9376",
+      "Avg_Confidence": "0.7832",
+      "Real_Video_Recall": "0.8764",
+      "Real_Video_Accuracy": "0.8764",
+      "Fake_Video_Recall": "0.9631",
+      "Fake_Video_Accuracy": "0.9631",
+      "Total_Samples": 922,
+      "Real_Samples": 461,
+      "Fake_Samples": 461
+    },
+    {
+      "Ranking": "",
+      "Model_Name": "EfficientNet_Complete_Best",
+      "Accuracy": "0.9436",
+      "F1_Score": "0.9434",
+      "Recall": "0.9436",
+      "Precision": "0.9489",
+      "AUC_ROC": "0.9771",
+      "Avg_Confidence": "0.9406",
+      "Real_Video_Recall": "0.8894",
+      "Real_Video_Accuracy": "0.8894",
+      "Fake_Video_Recall": "0.9978",
+      "Fake_Video_Accuracy": "0.9978",
+      "Total_Samples": 922,
+      "Real_Samples": 461,
+      "Fake_Samples": 461
+    },
+    {
+      "Ranking": "",
+      "Model_Name": "High_Accuracy_Model",
+      "Accuracy": "0.9523",
+      "F1_Score": "0.9522",
+      "Recall": "0.9523",
+      "Precision": "0.9537",
+      "AUC_ROC": "0.9634",
+      "Avg_Confidence": "0.9295",
+      "Real_Video_Recall": "0.9241",
+      "Real_Video_Accuracy": "0.9241",
+      "Fake_Video_Recall": "0.9805",
+      "Fake_Video_Accuracy": "0.9805",
+      "Total_Samples": 922,
+      "Real_Samples": 461,
+      "Fake_Samples": 461
+    }
+  ],
+  "evaluation_time": "20260128_235931",
+  "note": "完整模型测试集评估结果（移除有问题的模型）"
+}

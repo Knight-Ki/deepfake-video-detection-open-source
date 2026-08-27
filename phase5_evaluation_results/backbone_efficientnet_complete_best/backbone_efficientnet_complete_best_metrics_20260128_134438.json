@@ -1,0 +1,776 @@
+{
+  "model_info": {
+    "model_name": "backbone_efficientnet_complete_best",
+    "backbone": "unknown",
+    "use_noise": true,
+    "noise_prob": 0.5,
+    "training_best_acc": 0.9630434782608696,
+    "training_best_recall": 0.9608695652173913,
+    "checkpoint_path": "E:\\python project\\deepfake-video-detection\\checkpoints\\phase5_complete_fixed\\backbone_efficientnet_complete_best.pth"
+  },
+  "evaluation_metrics": {
+    "overall": {
+      "accuracy": 0.9577006507592191,
+      "precision": 0.9595190854119425,
+      "recall": 0.9577006507592191,
+      "f1_score": 0.9576587619797867
+    },
+    "per_class": {
+      "precision": [
+        0.9884259259259259,
+        0.9306122448979591
+      ],
+      "recall": [
+        0.9262472885032538,
+        0.9891540130151844
+      ],
+      "f1_score": [
+        0.9563269876819709,
+        0.9589905362776026
+      ]
+    },
+    "confusion_matrix": [
+      [
+        427,
+        34
+      ],
+      [
+        5,
+        456
+      ]
+    ],
+    "class_names": [
+      "真实",
+      "虚假"
+    ],
+    "classification_report": {
+      "真实": {
+        "precision": 0.9884259259259259,
+        "recall": 0.9262472885032538,
+        "f1-score": 0.9563269876819709,
+        "support": 461.0
+      },
+      "虚假": {
+        "precision": 0.9306122448979591,
+        "recall": 0.9891540130151844,
+        "f1-score": 0.9589905362776026,
+        "support": 461.0
+      },
+      "accuracy": 0.9577006507592191,
+      "macro avg": {
+        "precision": 0.9595190854119425,
+        "recall": 0.9577006507592191,
+        "f1-score": 0.9576587619797867,
+        "support": 922.0
+      },
+      "weighted avg": {
+        "precision": 0.9595190854119425,
+        "recall": 0.9577006507592191,
+        "f1-score": 0.9576587619797867,
+        "support": 922.0
+      }
+    },
+    "roc_info": {
+      "roc_auc": 0.9825381962253141,
+      "fpr": [
+        0.0,
+        0.0,
+        0.0,
+        0.0021691973969631237,
+        0.0021691973969631237,
+        0.004338394793926247,
+        0.004338394793926247,
+        0.006507592190889371,
+        0.006507592190889371,
+        0.008676789587852495,
+        0.008676789587852495,
+        0.013015184381778741,
+        0.013015184381778741,
+        0.015184381778741865,
+        0.015184381778741865,
+        0.01735357917570499,
+        0.01735357917570499,
+        0.019522776572668113,
+        0.019522776572668113,
+        0.021691973969631236,
+        0.021691973969631236,
+        0.02386117136659436,
+        0.02386117136659436,
+        0.026030368763557483,
+        0.026030368763557483,
+        0.028199566160520606,
+        0.028199566160520606,
+        0.03036876355748373,
+        0.03036876355748373,
+        0.03253796095444685,
+        0.03253796095444685,
+        0.03470715835140998,
+        0.03470715835140998,
+        0.04121475054229935,
+        0.04121475054229935,
+        0.04338394793926247,
+        0.04338394793926247,
+        0.0455531453362256,
+        0.0455531453362256,
+        0.04772234273318872,
+        0.04772234273318872,
+        0.049891540130151846,
+        0.049891540130151846,
+        0.052060737527114966,
+        0.052060737527114966,
+        0.05422993492407809,
+        0.05422993492407809,
+        0.05639913232104121,
+        0.05639913232104121,
+        0.05856832971800434,
+        0.05856832971800434,
+        0.06073752711496746,
+        0.06073752711496746,
+        0.06290672451193059,
+        0.06290672451193059,
+        0.0650759219088937,
+        0.0650759219088937,
+        0.06724511930585683,
+        0.06724511930585683,
+        0.06941431670281996,
+        0.06941431670281996,
+        0.07158351409978309,
+        0.07158351409978309,
+        0.07592190889370933,
+        0.07592190889370933,
+        0.08026030368763558,
+        0.08026030368763558,
+        0.08459869848156182,
+        0.08459869848156182,
+        1.0
+      ],
+      "tpr": [
+        0.0,
+        0.0021691973969631237,
+        0.41431670281995664,
+        0.41431670281995664,
+        0.42516268980477223,
+        0.42516268980477223,
+        0.43817787418655096,
+        0.43817787418655096,
+        0.5336225596529284,
+        0.5336225596529284,
+        0.5704989154013015,
+        0.5704989154013015,
+        0.579175704989154,
+        0.579175704989154,
+        0.6355748373101953,
+        0.6355748373101953,
+        0.6464208242950108,
+        0.6464208242950108,
+        0.648590021691974,
+        0.648590021691974,
+        0.6572668112798264,
+        0.6572668112798264,
+        0.6594360086767896,
+        0.6594360086767896,
+        0.6746203904555315,
+        0.6746203904555315,
+        0.6898047722342733,
+        0.6898047722342733,
+        0.7635574837310195,
+        0.7635574837310195,
+        0.7939262472885033,
+        0.7939262472885033,
+        0.8373101952277657,
+        0.8373101952277657,
+        0.8546637744034707,
+        0.8546637744034707,
+        0.8633405639913232,
+        0.8633405639913232,
+        0.8655097613882863,
+        0.8655097613882863,
+        0.8785249457700651,
+        0.8785249457700651,
+        0.8893709327548807,
+        0.8893709327548807,
+        0.8915401301518439,
+        0.8915401301518439,
+        0.8980477223427332,
+        0.8980477223427332,
+        0.9175704989154013,
+        0.9175704989154013,
+        0.9197396963123644,
+        0.9197396963123644,
+        0.9414316702819957,
+        0.9414316702819957,
+        0.9479392624728851,
+        0.9479392624728851,
+        0.9544468546637744,
+        0.9544468546637744,
+        0.9674620390455532,
+        0.9674620390455532,
+        0.982646420824295,
+        0.982646420824295,
+        0.9891540130151844,
+        0.9891540130151844,
+        0.9956616052060737,
+        0.9956616052060737,
+        0.9978308026030369,
+        0.9978308026030369,
+        1.0,
+        1.0
+      ],
+      "thresholds": [
+        Infinity,
+        0.9999431371688843,
+        0.9594513773918152,
+        0.9590399265289307,
+        0.9549165964126587,
+        0.9546738266944885,
+        0.9489692449569702,
+        0.9476255774497986,
+        0.9301472902297974,
+        0.9300323128700256,
+        0.9180687665939331,
+        0.9173083901405334,
+        0.9127137660980225,
+        0.9123152494430542,
+        0.8982018232345581,
+        0.8979600667953491,
+        0.8907588124275208,
+        0.8903825283050537,
+        0.8903271555900574,
+        0.8902674317359924,
+        0.8883863091468811,
+        0.8867993950843811,
+        0.8857693076133728,
+        0.8855663537979126,
+        0.8823922276496887,
+        0.8813185691833496,
+        0.8781516551971436,
+        0.8780459761619568,
+        0.8527798056602478,
+        0.8522173762321472,
+        0.8419087529182434,
+        0.8417103886604309,
+        0.8316376805305481,
+        0.8311578035354614,
+        0.8236947655677795,
+        0.823111891746521,
+        0.8199178576469421,
+        0.8197338581085205,
+        0.8195215463638306,
+        0.818447470664978,
+        0.8132073879241943,
+        0.813161313533783,
+        0.8095295429229736,
+        0.8072739243507385,
+        0.8023812770843506,
+        0.8008301258087158,
+        0.7888836860656738,
+        0.7870295643806458,
+        0.7708653211593628,
+        0.7696343660354614,
+        0.7694178819656372,
+        0.7650936841964722,
+        0.7470155954360962,
+        0.7459402084350586,
+        0.7392449378967285,
+        0.7368612885475159,
+        0.7338843941688538,
+        0.7321197986602783,
+        0.7178794741630554,
+        0.7096551656723022,
+        0.6832008361816406,
+        0.680396556854248,
+        0.6583094596862793,
+        0.46807757019996643,
+        0.43628957867622375,
+        0.3971557915210724,
+        0.3669683039188385,
+        0.22755485773086548,
+        0.22361090779304504,
+        9.398207373886748e-33
+      ]
+    },
+    "sample_count": 922
+  },
+  "error_analysis": {
+    "total_samples": 922,
+    "correct_predictions": 883,
+    "incorrect_predictions": 39,
+    "error_rate": 0.04229934924078091,
+    "error_types": {
+      "false_positive": 34,
+      "false_negative": 5
+    },
+    "error_samples": [
+      {
+        "index": 212,
+        "file_path": "data/processed/splits\\test\\real\\real_aug_1292_16__outside_talking_pan_laughing.mp4",
+        "true_label": 0,
+        "predicted_label": 1,
+        "confidence": 0.6309853196144104,
+        "probabilities": [
+          0.3690146207809448,
+          0.6309853196144104
+        ],
+        "error_type": "FP"
+      },
+      {
+        "index": 331,
+        "file_path": "data/processed/splits\\test\\real\\real_aug_2233_04__talking_against_wall.mp4",
+        "true_label": 0,
+        "predicted_label": 1,
+        "confidence": 0.823111891746521,
+        "probabilities": [
+          0.1768881231546402,
+          0.823111891746521
+        ],
+        "error_type": "FP"
+      },
+      {
+        "index": 405,
+        "file_path": "data/processed/splits\\test\\real\\real_orig_0003_01__kitchen_still.mp4",
+        "true_label": 0,
+        "predicted_label": 1,
+        "confidence": 0.818447470664978,
+        "probabilities": [
+          0.18155254423618317,
+          0.818447470664978
+        ],
+        "error_type": "FP"
+      },
+      {
+        "index": 406,
+        "file_path": "data/processed/splits\\test\\real\\real_orig_0006_01__outside_talking_still_laughing.mp4",
+        "true_label": 0,
+        "predicted_label": 1,
+        "confidence": 0.8197338581085205,
+        "probabilities": [
+          0.18026617169380188,
+          0.8197338581085205
+        ],
+        "error_type": "FP"
+      },
+      {
+        "index": 407,
+        "file_path": "data/processed/splits\\test\\real\\real_orig_0009_01__talking_against_wall.mp4",
+        "true_label": 0,
+        "predicted_label": 1,
+        "confidence": 0.8316006660461426,
+        "probabilities": [
+          0.16839928925037384,
+          0.8316006660461426
+        ],
+        "error_type": "FP"
+      },
+      {
+        "index": 408,
+        "file_path": "data/processed/splits\\test\\real\\real_orig_0035_03__kitchen_still.mp4",
+        "true_label": 0,
+        "predicted_label": 1,
+        "confidence": 0.8855663537979126,
+        "probabilities": [
+          0.11443359404802322,
+          0.8855663537979126
+        ],
+        "error_type": "FP"
+      },
+      {
+        "index": 409,
+        "file_path": "data/processed/splits\\test\\real\\real_orig_0040_03__secret_conversation.mp4",
+        "true_label": 0,
+        "predicted_label": 1,
+        "confidence": 0.8867993950843811,
+        "probabilities": [
+          0.11320057511329651,
+          0.8867993950843811
+        ],
+        "error_type": "FP"
+      },
+      {
+        "index": 410,
+        "file_path": "data/processed/splits\\test\\real\\real_orig_0046_03__walking_outside_cafe_disgusted.mp4",
+        "true_label": 0,
+        "predicted_label": 1,
+        "confidence": 0.7650936841964722,
+        "probabilities": [
+          0.23490627110004425,
+          0.7650936841964722
+        ],
+        "error_type": "FP"
+      },
+      {
+        "index": 411,
+        "file_path": "data/processed/splits\\test\\real\\real_orig_0053_04__podium_speech_happy.mp4",
+        "true_label": 0,
+        "predicted_label": 1,
+        "confidence": 0.9300323128700256,
+        "probabilities": [
+          0.06996768712997437,
+          0.9300323128700256
+        ],
+        "error_type": "FP"
+      },
+      {
+        "index": 412,
+        "file_path": "data/processed/splits\\test\\real\\real_orig_0054_04__secret_conversation.mp4",
+        "true_label": 0,
+        "predicted_label": 1,
+        "confidence": 0.8522173762321472,
+        "probabilities": [
+          0.14778263866901398,
+          0.8522173762321472
+        ],
+        "error_type": "FP"
+      },
+      {
+        "index": 414,
+        "file_path": "data/processed/splits\\test\\real\\real_orig_0066_05__podium_speech_happy.mp4",
+        "true_label": 0,
+        "predicted_label": 1,
+        "confidence": 0.8072739243507385,
+        "probabilities": [
+          0.19272606074810028,
+          0.8072739243507385
+        ],
+        "error_type": "FP"
+      },
+      {
+        "index": 416,
+        "file_path": "data/processed/splits\\test\\real\\real_orig_0081_06__walking_down_indoor_hall_disgust.mp4",
+        "true_label": 0,
+        "predicted_label": 1,
+        "confidence": 0.8902674317359924,
+        "probabilities": [
+          0.10973261296749115,
+          0.8902674317359924
+        ],
+        "error_type": "FP"
+      },
+      {
+        "index": 418,
+        "file_path": "data/processed/splits\\test\\real\\real_orig_0087_07__kitchen_pan.mp4",
+        "true_label": 0,
+        "predicted_label": 1,
+        "confidence": 0.7870295643806458,
+        "probabilities": [
+          0.21297042071819305,
+          0.7870295643806458
+        ],
+        "error_type": "FP"
+      },
+      {
+        "index": 419,
+        "file_path": "data/processed/splits\\test\\real\\real_orig_0094_07__talking_angry_couch.mp4",
+        "true_label": 0,
+        "predicted_label": 1,
+        "confidence": 0.9123152494430542,
+        "probabilities": [
+          0.0876847580075264,
+          0.9123152494430542
+        ],
+        "error_type": "FP"
+      },
+      {
+        "index": 420,
+        "file_path": "data/processed/splits\\test\\real\\real_orig_0098_08__exit_phone_room.mp4",
+        "true_label": 0,
+        "predicted_label": 1,
+        "confidence": 0.7459402084350586,
+        "probabilities": [
+          0.2540597915649414,
+          0.7459402084350586
+        ],
+        "error_type": "FP"
+      },
+      {
+        "index": 422,
+        "file_path": "data/processed/splits\\test\\real\\real_orig_0104_08__talking_against_wall.mp4",
+        "true_label": 0,
+        "predicted_label": 1,
+        "confidence": 0.7321197986602783,
+        "probabilities": [
+          0.2678802013397217,
+          0.7321197986602783
+        ],
+        "error_type": "FP"
+      },
+      {
+        "index": 423,
+        "file_path": "data/processed/splits\\test\\real\\real_orig_0113_09__talking_against_wall.mp4",
+        "true_label": 0,
+        "predicted_label": 1,
+        "confidence": 0.8417103886604309,
+        "probabilities": [
+          0.1582895964384079,
+          0.8417103886604309
+        ],
+        "error_type": "FP"
+      },
+      {
+        "index": 426,
+        "file_path": "data/processed/splits\\test\\real\\real_orig_0126_10__walking_outside_cafe_disgusted.mp4",
+        "true_label": 0,
+        "predicted_label": 1,
+        "confidence": 0.9476255774497986,
+        "probabilities": [
+          0.05237444490194321,
+          0.9476255774497986
+        ],
+        "error_type": "FP"
+      },
+      {
+        "index": 427,
+        "file_path": "data/processed/splits\\test\\real\\real_orig_0141_12__hugging_happy.mp4",
+        "true_label": 0,
+        "predicted_label": 1,
+        "confidence": 0.680396556854248,
+        "probabilities": [
+          0.31960341334342957,
+          0.680396556854248
+        ],
+        "error_type": "FP"
+      },
+      {
+        "index": 428,
+        "file_path": "data/processed/splits\\test\\real\\real_orig_0149_12__talking_angry_couch.mp4",
+        "true_label": 0,
+        "predicted_label": 1,
+        "confidence": 0.7368612885475159,
+        "probabilities": [
+          0.26313871145248413,
+          0.7368612885475159
+        ],
+        "error_type": "FP"
+      },
+      {
+        "index": 434,
+        "file_path": "data/processed/splits\\test\\real\\real_orig_0180_14__walking_and_outside_surprised.mp4",
+        "true_label": 0,
+        "predicted_label": 1,
+        "confidence": 0.9173083901405334,
+        "probabilities": [
+          0.08269166201353073,
+          0.9173083901405334
+        ],
+        "error_type": "FP"
+      },
+      {
+        "index": 435,
+        "file_path": "data/processed/splits\\test\\real\\real_orig_0190_15__outside_talking_still_laughing.mp4",
+        "true_label": 0,
+        "predicted_label": 1,
+        "confidence": 0.9590399265289307,
+        "probabilities": [
+          0.04096006974577904,
+          0.9590399265289307
+        ],
+        "error_type": "FP"
+      },
+      {
+        "index": 436,
+        "file_path": "data/processed/splits\\test\\real\\real_orig_0202_16__kitchen_still.mp4",
+        "true_label": 0,
+        "predicted_label": 1,
+        "confidence": 0.7696343660354614,
+        "probabilities": [
+          0.23036563396453857,
+          0.7696343660354614
+        ],
+        "error_type": "FP"
+      },
+      {
+        "index": 438,
+        "file_path": "data/processed/splits\\test\\real\\real_orig_0221_17__walking_down_indoor_hall_disgust.mp4",
+        "true_label": 0,
+        "predicted_label": 1,
+        "confidence": 0.7096551656723022,
+        "probabilities": [
+          0.29034480452537537,
+          0.7096551656723022
+        ],
+        "error_type": "FP"
+      },
+      {
+        "index": 440,
+        "file_path": "data/processed/splits\\test\\real\\real_orig_0231_18__talking_against_wall.mp4",
+        "true_label": 0,
+        "predicted_label": 1,
+        "confidence": 0.8903825283050537,
+        "probabilities": [
+          0.10961747914552689,
+          0.8903825283050537
+        ],
+        "error_type": "FP"
+      },
+      {
+        "index": 443,
+        "file_path": "data/processed/splits\\test\\real\\real_orig_0283_22__talking_against_wall.mp4",
+        "true_label": 0,
+        "predicted_label": 1,
+        "confidence": 0.8314436674118042,
+        "probabilities": [
+          0.1685563176870346,
+          0.8314436674118042
+        ],
+        "error_type": "FP"
+      },
+      {
+        "index": 444,
+        "file_path": "data/processed/splits\\test\\real\\real_orig_0296_23__secret_conversation.mp4",
+        "true_label": 0,
+        "predicted_label": 1,
+        "confidence": 0.813161313533783,
+        "probabilities": [
+          0.18683871626853943,
+          0.813161313533783
+        ],
+        "error_type": "FP"
+      },
+      {
+        "index": 447,
+        "file_path": "data/processed/splits\\test\\real\\real_orig_0311_24__talking_against_wall.mp4",
+        "true_label": 0,
+        "predicted_label": 1,
+        "confidence": 0.8813185691833496,
+        "probabilities": [
+          0.11868138611316681,
+          0.8813185691833496
+        ],
+        "error_type": "FP"
+      },
+      {
+        "index": 449,
+        "file_path": "data/processed/splits\\test\\real\\real_orig_0321_25__talking_against_wall.mp4",
+        "true_label": 0,
+        "predicted_label": 1,
+        "confidence": 0.8780459761619568,
+        "probabilities": [
+          0.1219540536403656,
+          0.8780459761619568
+        ],
+        "error_type": "FP"
+      },
+      {
+        "index": 453,
+        "file_path": "data/processed/splits\\test\\real\\real_orig_0331_26__secret_conversation.mp4",
+        "true_label": 0,
+        "predicted_label": 1,
+        "confidence": 0.8311578035354614,
+        "probabilities": [
+          0.168842151761055,
+          0.8311578035354614
+        ],
+        "error_type": "FP"
+      },
+      {
+        "index": 454,
+        "file_path": "data/processed/splits\\test\\real\\real_orig_0332_26__talking_against_wall.mp4",
+        "true_label": 0,
+        "predicted_label": 1,
+        "confidence": 0.8008301258087158,
+        "probabilities": [
+          0.19916993379592896,
+          0.8008301258087158
+        ],
+        "error_type": "FP"
+      },
+      {
+        "index": 455,
+        "file_path": "data/processed/splits\\test\\real\\real_orig_0335_26__walking_outside_cafe_disgusted.mp4",
+        "true_label": 0,
+        "predicted_label": 1,
+        "confidence": 0.9546738266944885,
+        "probabilities": [
+          0.04532616212964058,
+          0.9546738266944885
+        ],
+        "error_type": "FP"
+      },
+      {
+        "index": 457,
+        "file_path": "data/processed/splits\\test\\real\\real_orig_0347_27__walking_and_outside_surprised.mp4",
+        "true_label": 0,
+        "predicted_label": 1,
+        "confidence": 0.8979600667953491,
+        "probabilities": [
+          0.10203991085290909,
+          0.8979600667953491
+        ],
+        "error_type": "FP"
+      },
+      {
+        "index": 458,
+        "file_path": "data/processed/splits\\test\\real\\real_orig_0354_28__kitchen_still.mp4",
+        "true_label": 0,
+        "predicted_label": 1,
+        "confidence": 0.9177326560020447,
+        "probabilities": [
+          0.08226727694272995,
+          0.9177326560020447
+        ],
+        "error_type": "FP"
+      },
+      {
+        "index": 480,
+        "file_path": "data/processed/splits\\test\\fake\\fake_0181_02_06__walking_outside_cafe_disgusted__37DH75GQ.mp4",
+        "true_label": 1,
+        "predicted_label": 0,
+        "confidence": 0.539854109287262,
+        "probabilities": [
+          0.539854109287262,
+          0.46014589071273804
+        ],
+        "error_type": "FN"
+      },
+      {
+        "index": 548,
+        "file_path": "data/processed/splits\\test\\fake\\fake_0647_04_18__exit_phone_room__6J3ZFEJQ.mp4",
+        "true_label": 1,
+        "predicted_label": 0,
+        "confidence": 0.7763891220092773,
+        "probabilities": [
+          0.7763891220092773,
+          0.22361090779304504
+        ],
+        "error_type": "FN"
+      },
+      {
+        "index": 830,
+        "file_path": "data/processed/splits\\test\\fake\\fake_2449_21_11__walking_outside_cafe_disgusted__DU9VH27B.mp4",
+        "true_label": 1,
+        "predicted_label": 0,
+        "confidence": 0.5637103915214539,
+        "probabilities": [
+          0.5637103915214539,
+          0.43628957867622375
+        ],
+        "error_type": "FN"
+      },
+      {
+        "index": 853,
+        "file_path": "data/processed/splits\\test\\fake\\fake_2603_23_22__walking_outside_cafe_disgusted__TU7RHG0S.mp4",
+        "true_label": 1,
+        "predicted_label": 0,
+        "confidence": 0.6330316662788391,
+        "probabilities": [
+          0.6330316662788391,
+          0.3669683039188385
+        ],
+        "error_type": "FN"
+      },
+      {
+        "index": 862,
+        "file_path": "data/processed/splits\\test\\fake\\fake_2666_25_02__exit_phone_room__Z7FQ69VP.mp4",
+        "true_label": 1,
+        "predicted_label": 0,
+        "confidence": 0.5572481751441956,
+        "probabilities": [
+          0.5572481751441956,
+          0.44275182485580444
+        ],
+        "error_type": "FN"
+      }
+    ]
+  },
+  "evaluation_time": "20260128_134438",
+  "evaluation_dataset": "test"
+}
